@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.mypy_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Служебные файлы генерации отчёта и локальные артефакты (не нужны в репозитории кода)
+logs/
+screenshots/
+generate_report.py
+generate_visuals.py
+convert_docx_to_pdf.py
+verify_report.py
+DEFENSE_GUIDE.md
+*.docx
+*.pdf

@@ -1,0 +1,10 @@
+{
+  "esversion": 11,
+  "node": true,
+  "browser": false,
+  "undef": true,
+  "unused": true,
+  "eqeqeq": true,
+  "curly": true,
+  "strict": "global"
+}

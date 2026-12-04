@@ -1,0 +1,14 @@
+{
+  "name": "task-planner-api",
+  "version": "1.0.0",
+  "description": "Educational Task Planner & Scheduler REST API Service",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "lint": "eslint .",
+    "jshint": "jshint ."
+  },
+  "keywords": ["task", "scheduler", "planner", "api"],
+  "author": "Khromchenkov D. D.",
+  "license": "MIT"
+}
